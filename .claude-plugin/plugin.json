@@ -1,0 +1,18 @@
+{
+  "name": "plum-cre-lending",
+  "version": "1.0.0",
+  "description": "Commercial real estate lending, capital markets and investment sales skills for Claude Code, with a tested loan calculator.",
+  "author": {
+    "name": "Plum"
+  },
+  "homepage": "https://github.com/chris-plum/plum-cre-lending",
+  "repository": "https://github.com/chris-plum/plum-cre-lending",
+  "license": "Apache-2.0",
+  "keywords": [
+    "commercial-real-estate",
+    "lending",
+    "underwriting",
+    "capital-markets",
+    "brokerage"
+  ]
+}

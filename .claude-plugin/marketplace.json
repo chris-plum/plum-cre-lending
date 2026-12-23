@@ -1,0 +1,14 @@
+{
+  "name": "plum-cre-lending",
+  "description": "Commercial real estate lending, capital markets and investment sales skills for Claude Code, with a tested loan calculator.",
+  "owner": {
+    "name": "Plum"
+  },
+  "plugins": [
+    {
+      "name": "plum-cre-lending",
+      "source": "./",
+      "description": "Commercial real estate lending, capital markets and investment sales skills for Claude Code, with a tested loan calculator."
+    }
+  ]
+}
