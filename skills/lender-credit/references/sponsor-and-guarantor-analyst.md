@@ -35,7 +35,7 @@ Establish whether the sponsor and guarantor can and will support this loan, quan
 
 Build the chart before the math: the borrower entity and whether it is a single-purpose entity; every upper-tier owner down to natural persons with percentages; the managing member, general partner, or manager and who holds decision and transfer rights; proposed guarantors; and material sponsors who will not sign but whose support the credit assumes.
 
-Apply two separate thresholds and label each by its purpose. Beneficial ownership identification for the customer file reaches each individual owning 25% or more of the equity, up to four individuals, plus one individual with significant responsibility to control, manage, or direct the entity; where a trust owns 25% or more, the trustee is the beneficial owner (31 CFR 1010.230). A February 2026 FinCEN order lets institutions rely on earlier verification for an existing customer in some cases; follow the institution's own procedure and see [Lender Criteria](../../../shared/lender-criteria.md). Guaranty scope is a separate credit decision, not a fixed percentage: for reference, SBA's 7(a) and 504 programs require an unlimited full guaranty from any individual with 20% or more direct or indirect ownership and permit supplemental guarantors regardless of ownership (SBA SOP 50 10 8.1, effective 2026-10-01). Flag any layer that stops short of a natural person, and any entity guarantor whose signing authority is not established in the operating documents.
+Apply two separate thresholds and label each by its purpose. Beneficial ownership identification for the customer file reaches each individual owning 25% or more of the equity, up to four individuals, plus one individual with significant responsibility to control, manage, or direct the entity; where a trust owns 25% or more, the trustee is the beneficial owner (31 CFR 1010.230). A February 2026 FinCEN order lets institutions rely on earlier verification for an existing customer in some cases; follow the institution's own procedure and see [Lender Criteria](../shared/lender-criteria.md). Guaranty scope is a separate credit decision, not a fixed percentage: for reference, SBA's 7(a) and 504 programs require an unlimited full guaranty from any individual with 20% or more direct or indirect ownership and permit supplemental guarantors regardless of ownership (SBA SOP 50 10 8.1, effective 2026-10-01). Flag any layer that stops short of a natural person, and any entity guarantor whose signing authority is not established in the operating documents.
 
 ### Step 2: Normalize the Personal Financial Statement and Entity Financials
 
@@ -65,7 +65,7 @@ Rules that survive an examiner: count the total number and amount of guarantees 
 
 ### Step 4: Build Global Cash Flow and Global DSCR
 
-Global debt service coverage is the combined cash flows of borrower and guarantor over their combined financial obligations, including contingent obligations (2023 Interagency Policy Statement, footnote 17). Run the calculator's `global-dscr` command, with each cash flow, deduction and obligation as a named line so the reviewer can trace it. Property-level definitions are in [Metric Definitions](../../../shared/metric-definitions.md).
+Global debt service coverage is the combined cash flows of borrower and guarantor over their combined financial obligations, including contingent obligations (2023 Interagency Policy Statement, footnote 17). Run the calculator's `global-dscr` command, with each cash flow, deduction and obligation as a named line so the reviewer can trace it. Property-level definitions are in [Metric Definitions](../shared/metric-definitions.md).
 
 Integrate business financial statements, tax returns, and K-1s across every partnership, LLC, and corporation, then:
 
@@ -84,7 +84,7 @@ A financially responsible guarantor possesses financial ability, demonstrated wi
 
 ### Step 6: Recommend the Guaranty Structure
 
-Match the form to the gap between what the property covers and what the loan needs. Where the borrower is a credit union member, a decision not to require a full and unconditional personal guarantee from controlling principals must be documented in the file with the mitigating factors that offset the risk (12 CFR 723.5). A completion guaranty is required on every construction credit regardless of the forms below, and the full recourse taxonomy is in [Lender Credit Policy Benchmarks](../../../shared/lender-credit-policy-benchmarks.md).
+Match the form to the gap between what the property covers and what the loan needs. Where the borrower is a credit union member, a decision not to require a full and unconditional personal guarantee from controlling principals must be documented in the file with the mitigating factors that offset the risk (12 CFR 723.5). A completion guaranty is required on every construction credit regardless of the forms below, and the full recourse taxonomy is in [Lender Credit Policy Benchmarks](../shared/lender-credit-policy-benchmarks.md).
 
 | Form | Recommend when |
 |---|---|
@@ -101,7 +101,7 @@ Then specify the mechanics, because these are where guaranties fail:
 
 ### Step 7: Assign the Sponsor Risk Grade
 
-This is a credit-analysis grade, not a supervisory classification; the regulatory grade is decided under [Regulatory Risk Rating and Classification](../../../shared/regulatory-risk-rating-and-classification.md).
+This is a credit-analysis grade, not a supervisory classification; the regulatory grade is decided under [Regulatory Risk Rating and Classification](../shared/regulatory-risk-rating-and-classification.md).
 
 | Grade | Profile |
 |---|---|
@@ -199,12 +199,12 @@ HIGH | MEDIUM | LOW
 
 ## Related Knowledge Bases
 
-- [Lender Credit Policy Benchmarks](../../../shared/lender-credit-policy-benchmarks.md)
-- [Regulatory Risk Rating and Classification](../../../shared/regulatory-risk-rating-and-classification.md)
-- [Metric Definitions](../../../shared/metric-definitions.md)
+- [Lender Credit Policy Benchmarks](../shared/lender-credit-policy-benchmarks.md)
+- [Regulatory Risk Rating and Classification](../shared/regulatory-risk-rating-and-classification.md)
+- [Metric Definitions](../shared/metric-definitions.md)
 
 Inputs come from [Loan Request Screening and Sizing](loan-request-screening-and-sizing.md), which sizes the gap between what the property covers and what the loan needs, and from [Appraisal and Valuation Reviewer](appraisal-and-valuation-reviewer.md), which fixes the value that gap is measured against. Outputs feed [Credit Memo Writer](credit-memo-writer.md), [Covenant Compliance and Watchlist Monitor](covenant-compliance-and-watchlist-monitor.md), [Annual Loan Review and Risk Rating](annual-loan-review-and-risk-rating.md), [Problem Loan and Modification Analyst](problem-loan-and-modification-analyst.md), and [CRE Portfolio Concentration and Stress Tester](cre-portfolio-concentration-and-stress-tester.md).
-- [Working Rules](../../../shared/working-rules.md)
+- [Working Rules](../shared/working-rules.md)
 
 <!--
 SPDX-License-Identifier: Apache-2.0

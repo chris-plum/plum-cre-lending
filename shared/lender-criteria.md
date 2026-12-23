@@ -1,6 +1,6 @@
 # Lender Criteria
 
-Checked 2026-12-23. This is the one place in the plugin for lender minimums. It holds only criteria a lender or regulator publishes. A criterion with no published source has no number here: get it from the lender.
+Checked 2026-12-23. This is the one place in the pack for lender minimums. It holds only criteria a lender or regulator publishes. A criterion with no published source has no number here: get it from the lender.
 
 **How to use it:** take the program row, confirm the term sheet is still current, and enter the limits in the calculator's `tests` block. State the source beside each threshold in the deliverable.
 

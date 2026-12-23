@@ -39,7 +39,7 @@ Get the arithmetic right first, because both halves are definitional, not collat
 
 ### Step 2: Segment the Book the Way the Guidance Names
 
-Cut every dimension the 2006 guidance names, then cross-tab. Detail and definitions live in [CRE Concentration and Stress Testing](../../../shared/cre-concentration-and-stress-testing.md).
+Cut every dimension the 2006 guidance names, then cross-tab. Detail and definitions live in [CRE Concentration and Stress Testing](../shared/cre-concentration-and-stress-testing.md).
 
 | Dimension | Cut | Why it earns a line in the report |
 |---|---|---|
@@ -70,7 +70,7 @@ Say plainly in the output that the 100% and 300% figures are screening indicator
 
 ### Step 4: Run Sensitivity First, Then Scenario
 
-Sensitivity finds the breaking variable. Scenario sizes the capital impact. Both are expected; a sophisticated portfolio model is not. Use the calculator's `stress` command for each sampled loan and `size` for the refinance test. Definitions are in [Metric Definitions](../../../shared/metric-definitions.md).
+Sensitivity finds the breaking variable. Scenario sizes the capital impact. Both are expected; a sophisticated portfolio model is not. Use the calculator's `stress` command for each sampled loan and `size` for the refinance test. Definitions are in [Metric Definitions](../shared/metric-definitions.md).
 
 Move one variable at a time, across the shock variables named in the FDIC examination module, and report the level at which each segment breaks a policy floor:
 
@@ -99,7 +99,7 @@ Loans with no exit go to [Problem Loan and Modification Analyst](problem-loan-an
 
 Management reporting is expected to show changes in the portfolio's risk profile including risk-rating migrations. That is the bridge from a stress number to a classification and allowance conversation.
 
-- Map each stressed loan against the interagency criteria in [Regulatory Risk Rating and Classification](../../../shared/regulatory-risk-rating-and-classification.md): a well-defined weakness jeopardizing liquidation of the debt is the substandard threshold; potential weaknesses deserving close attention are special mention.
+- Map each stressed loan against the interagency criteria in [Regulatory Risk Rating and Classification](../shared/regulatory-risk-rating-and-classification.md): a well-defined weakness jeopardizing liquidation of the debt is the substandard threshold; potential weaknesses deserving close attention are special mention.
 - Project criticized and classified balances by segment under each scenario using the institution's own historical migration by segment and vintage. No regulator publishes a stressed migration matrix, so that history is the only defensible input; say so if you had to substitute judgment.
 - Translate migration into reserve pressure under ASC 326: which segments would change risk characteristics, which qualitative factors and reasonable-and-supportable forecasts the scenario implies, where a collateral-dependent measurement would take over, and the provision and earnings effect.
 - Run the post-stress capital math (capital less stressed losses net of pre-provision earnings, over stressed risk-weighted assets) against the board floor, and flag any scenario that breaches it.
@@ -195,7 +195,7 @@ HIGH | MEDIUM | LOW
 - Scenario severity is copied from a public supervisory stress test with no institution-specific calibration and no statement that it was borrowed
 - Results are presented to the board with no change to limits, underwriting, pricing, capital, or ACL, or the methodology has never been independently validated
 - Growth in a segment is outrunning the institution's ability to underwrite, monitor, and work out loans in it
-- Improving headline delinquency is used to override a failing refinance test. Delinquency is a lagging measure, and bank and CMBS figures cover different populations; see [Market Data](../../../shared/market-data.md)
+- Improving headline delinquency is used to override a failing refinance test. Delinquency is a lagging measure, and bank and CMBS figures cover different populations; see [Market Data](../shared/market-data.md)
 - Bank classification and ratio vocabulary is applied to a debt fund, life company, CMBS, or NCUA-supervised credit union portfolio without saying the framework does not govern it
 
 ---
@@ -223,10 +223,10 @@ HIGH | MEDIUM | LOW
 
 ## Related Knowledge Bases
 
-- [CRE Concentration and Stress Testing](../../../shared/cre-concentration-and-stress-testing.md)
-- [Regulatory Risk Rating and Classification](../../../shared/regulatory-risk-rating-and-classification.md)
-- [Metric Definitions](../../../shared/metric-definitions.md)
-- [Working Rules](../../../shared/working-rules.md)
+- [CRE Concentration and Stress Testing](../shared/cre-concentration-and-stress-testing.md)
+- [Regulatory Risk Rating and Classification](../shared/regulatory-risk-rating-and-classification.md)
+- [Metric Definitions](../shared/metric-definitions.md)
+- [Working Rules](../shared/working-rules.md)
 
 <!--
 SPDX-License-Identifier: Apache-2.0

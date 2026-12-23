@@ -54,7 +54,7 @@ Estimate proceeds from:
 - lender maximum loan size
 - property-type and tenant-risk overlay
 
-Put the terms in the calculator's `new_loan.size` block. Test DSCR as if amortizing, even for an interest-only quote. The calculator tests both in-place and underwritten income and uses the lowest result. State the value type: as-is, as-completed, as-stabilized, purchase price or indicative. Take each threshold from the quote or from [Lender Criteria](../../../shared/lender-criteria.md), and name its source.
+Put the terms in the calculator's `new_loan.size` block. Test DSCR as if amortizing, even for an interest-only quote. The calculator tests both in-place and underwritten income and uses the lowest result. State the value type: as-is, as-completed, as-stabilized, purchase price or indicative. Take each threshold from the quote or from [Lender Criteria](../shared/lender-criteria.md), and name its source.
 
 Include the exit test when the user can give the term, income at maturity, exit cap rate and refinance terms. If not, leave out the `exit` block, report the result as PROVISIONAL, and ask for those inputs. Do not make them up.
 
@@ -194,10 +194,10 @@ HIGH | MEDIUM | LOW
 
 ## Related Knowledge Bases
 
-- [Capital Markets Benchmarks](../../../shared/capital-markets-benchmarks.md)
-- [Rescue Capital and Preferred Equity](../../../shared/rescue-capital-and-pref-equity.md)
-- [Metric Definitions](../../../shared/metric-definitions.md)
-- [Working Rules](../../../shared/working-rules.md)
+- [Capital Markets Benchmarks](../shared/capital-markets-benchmarks.md)
+- [Rescue Capital and Preferred Equity](../shared/rescue-capital-and-pref-equity.md)
+- [Metric Definitions](../shared/metric-definitions.md)
+- [Working Rules](../shared/working-rules.md)
 
 <!--
 SPDX-License-Identifier: Apache-2.0

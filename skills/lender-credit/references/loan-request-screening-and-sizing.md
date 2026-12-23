@@ -8,7 +8,7 @@ Screen an incoming U.S. commercial real estate loan request for product and poli
 
 Use this skill at intake, when a broker package, borrower request, or relationship officer memo first reaches the credit side and someone has to decide whether the request is worth full underwriting. It answers four questions: does this belong in our book, how much will it actually support, which test binds, and what would have to be added to make it approvable. It is written for bank and credit union credit analysts and underwriters, and for debt fund, life company, agency, and CMBS originations and credit staff. It is educational decision support, not legal, tax, investment, accounting, or financing advice; your institution's board-approved credit policy, delegated authorities, and exception process control over anything here.
 
-This is the credit side of the transaction. Use it when the question is what the institution should offer. When the question is what a borrower can refinance, use [Refinance Proceeds Gap Analyzer](../../capital-markets/references/refinance-proceeds-gap-analyzer.md); to compare quotes a borrower has received, use [Capital Stack Term Sheet Comparator](../../capital-markets/references/capital-stack-term-sheet-comparator.md).
+This is the credit side of the transaction. Use it when the question is what the institution should offer. When the question is what a borrower can refinance, use Refinance Proceeds Gap Analyzer (in the `capital-markets` skill); to compare quotes a borrower has received, use Capital Stack Term Sheet Comparator (in the `capital-markets` skill).
 
 ---
 
@@ -43,7 +43,7 @@ Flag anything here that would end the conversation regardless of the math. A req
 
 ### Step 2: Confirm Product and Policy Fit
 
-Match the request to a lane before sizing it, using the lane matrix and structure signatures in [Lender Credit Policy Benchmarks](../../../shared/lender-credit-policy-benchmarks.md). Three fit questions decide it:
+Match the request to a lane before sizing it, using the lane matrix and structure signatures in [Lender Credit Policy Benchmarks](../shared/lender-credit-policy-benchmarks.md). Three fit questions decide it:
 
 - Do the collateral, loan size, and borrower structure qualify for the program at all (agency multifamily and FHA have eligibility gates before any sizing test), and does the lane fund the asset in its current condition (stabilized, transitional, under construction)?
 - Does the requested structure match the lane (recourse and covenants for a bank, long fixed low-leverage for a life company, cash management and rigid documents for CMBS, milestones and holdbacks for a bridge)?
@@ -59,11 +59,11 @@ Never size from a single NOI. Build and label at least two, three for transition
 - **Underwritten NOI**: in-place adjusted to lender conventions. The OCC handbook's underwriting conventions are management fees of 3% to 5% of effective gross income for office, retail (exclusive of reimbursements), and industrial and 5% of revenue for multifamily; leasing commissions of 4% of total lease payments for new leases and 2% for renewals; replacement reserves per square foot per year for office, retail, and industrial and per unit per year for multifamily; and multifamily operating expenses usually running 35% to 45% of revenue
 - **Stabilized NOI**: transitional requests only, with the cost and time to get there stated
 
-Label the value the same way. Under the Interagency Appraisal and Evaluation Guidelines, the valuation function is independent of loan production and the appraisal or evaluation is reviewed before the final credit decision, so any value used at screening is indicative until that happens. Banks may use an evaluation instead of an appraisal at a loan amount of $500,000 or less, or for a business loan of $1 million or less where real estate income is not the primary repayment source. They need a state-certified appraiser at $1 million and above, and for commercial real estate transactions of more than $500,000. Credit unions follow a different rule with a $1 million threshold (12 CFR 722.3). See [Lender Criteria](../../../shared/lender-criteria.md); the detailed review belongs to [Appraisal and Valuation Reviewer](appraisal-and-valuation-reviewer.md).
+Label the value the same way. Under the Interagency Appraisal and Evaluation Guidelines, the valuation function is independent of loan production and the appraisal or evaluation is reviewed before the final credit decision, so any value used at screening is indicative until that happens. Banks may use an evaluation instead of an appraisal at a loan amount of $500,000 or less, or for a business loan of $1 million or less where real estate income is not the primary repayment source. They need a state-certified appraiser at $1 million and above, and for commercial real estate transactions of more than $500,000. Credit unions follow a different rule with a $1 million threshold (12 CFR 722.3). See [Lender Criteria](../shared/lender-criteria.md); the detailed review belongs to [Appraisal and Valuation Reviewer](appraisal-and-valuation-reviewer.md).
 
 ### Step 4: Run Every Sizing Test and Name the Controlling One
 
-Size the request as the lesser of all applicable tests. HUD states the rule plainly for its programs: the maximum loan is the lesser of the requested amount, the amount allowed by statutory or program limits, the amount supportable by the debt service coverage ratio, and the amount supportable by the applicable loan ratios (Mortgagee Letter 2025-03). Run the calculator's `size` command with every threshold the institution supplies. It returns proceeds by test, the controlling test, the exit test and the shortfall against the request, and it lists tests that could not be run. For an acquisition, underwritten expenses must carry the buyer's property tax bill; see [Property Tax Reassessment](../../../shared/property-tax-reassessment.md). Formula definitions are in [Metric Definitions](../../../shared/metric-definitions.md) and are not restated in the output.
+Size the request as the lesser of all applicable tests. HUD states the rule plainly for its programs: the maximum loan is the lesser of the requested amount, the amount allowed by statutory or program limits, the amount supportable by the debt service coverage ratio, and the amount supportable by the applicable loan ratios (Mortgagee Letter 2025-03). Run the calculator's `size` command with every threshold the institution supplies. It returns proceeds by test, the controlling test, the exit test and the shortfall against the request, and it lists tests that could not be run. For an acquisition, underwritten expenses must carry the buyer's property tax bill; see [Property Tax Reassessment](../shared/property-tax-reassessment.md). Formula definitions are in [Metric Definitions](../shared/metric-definitions.md) and are not restated in the output.
 
 | Test | Input to use | Note |
 |---|---|---|
@@ -205,11 +205,11 @@ HIGH | MEDIUM | LOW
 
 ## Related Knowledge Bases
 
-- [Lender Credit Policy Benchmarks](../../../shared/lender-credit-policy-benchmarks.md)
-- [Lender Criteria](../../../shared/lender-criteria.md)
-- [Property Tax Reassessment](../../../shared/property-tax-reassessment.md)
-- [Metric Definitions](../../../shared/metric-definitions.md)
-- [Working Rules](../../../shared/working-rules.md)
+- [Lender Credit Policy Benchmarks](../shared/lender-credit-policy-benchmarks.md)
+- [Lender Criteria](../shared/lender-criteria.md)
+- [Property Tax Reassessment](../shared/property-tax-reassessment.md)
+- [Metric Definitions](../shared/metric-definitions.md)
+- [Working Rules](../shared/working-rules.md)
 
 <!--
 SPDX-License-Identifier: Apache-2.0

@@ -99,9 +99,9 @@ Work each operating assumption and mark it supported, thin, or unsupported.
 
 ### Step 7: Reconcile to Underwriting, Then Conclude
 
-- Compare line by line: NOI, market rent, vacancy, expense ratio, capital and reserve load, TI and LC, absorption period, capitalization rate, discount rate, exit rate, and value, using the calculator's `noi`, `value` and `metrics` commands for the mechanics. Check whether the appraisal's property tax line is the seller's bill or the buyer's; see [Property Tax Reassessment](../../../shared/property-tax-reassessment.md). Where the lender underwrites tighter, keep the lender's number; where the appraisal is tighter, ask why the credit memo is more optimistic than the independent valuation.
+- Compare line by line: NOI, market rent, vacancy, expense ratio, capital and reserve load, TI and LC, absorption period, capitalization rate, discount rate, exit rate, and value, using the calculator's `noi`, `value` and `metrics` commands for the mechanics. Check whether the appraisal's property tax line is the seller's bill or the buyer's; see [Property Tax Reassessment](../shared/property-tax-reassessment.md). Where the lender underwrites tighter, keep the lender's number; where the appraisal is tighter, ask why the credit memo is more optimistic than the independent valuation.
 - Apply the institution's own variance trigger and name it in the output; no agency source publishes a numeric tolerance. Document every rate difference but escalate only a material, supported one, since examiners generally are not expected to challenge cap or discount rate assumptions that differ only marginally from norms for the collateral.
-- Confirm the value premise driving LTV matches the asset and the strategy, and check the resulting LTV against policy and the supervisory limits summarized in [Credit Memo and Appraisal Review Standards](../../../shared/credit-memo-and-appraisal-review-standards.md).
+- Confirm the value premise driving LTV matches the asset and the strategy, and check the resulting LTV against policy and the supervisory limits summarized in [Credit Memo and Appraisal Review Standards](../shared/credit-memo-and-appraisal-review-standards.md).
 - Test validity if an existing valuation is being reused: passage of time, local market volatility, financing terms and availability, natural disasters, over or under supply of competing space, improvements or deferred maintenance at the subject or competitors, changed assumptions such as capitalization rates and lease terms, zoning, materials or technology changes, and environmental contamination. An arbitrary interval such as 12 months is not the deciding criterion, and the conclusion has to be documented. Deterioration flagged by [Covenant Compliance and Watchlist Monitor](covenant-compliance-and-watchlist-monitor.md), or a workout under [Problem Loan and Modification Analyst](problem-loan-and-modification-analyst.md), warrants a new or updated valuation on material change in project performance, in the geographic market or property type, in variances from original appraisal assumptions, or in project specifications.
 - Conclude. The reviewer cannot change the value conclusion. The choices are accept, accept with conditions, return to the appraiser with specific questions, or order a new compliant valuation; where a deficiency cannot be resolved with the appraiser, a compliant appraisal or evaluation must be obtained before the credit decision, and a second opinion of value requires a USPAP-compliant appraisal or appraisal review by a state certified or licensed appraiser. Accepted values and LTVs roll up through [CRE Portfolio Concentration and Stress Tester](cre-portfolio-concentration-and-stress-tester.md).
 
@@ -214,9 +214,9 @@ HIGH | MEDIUM | LOW
 
 ## Related Knowledge Bases
 
-- [Credit Memo and Appraisal Review Standards](../../../shared/credit-memo-and-appraisal-review-standards.md)
-- [Metric Definitions](../../../shared/metric-definitions.md)
-- [Working Rules](../../../shared/working-rules.md)
+- [Credit Memo and Appraisal Review Standards](../shared/credit-memo-and-appraisal-review-standards.md)
+- [Metric Definitions](../shared/metric-definitions.md)
+- [Working Rules](../shared/working-rules.md)
 
 <!--
 SPDX-License-Identifier: Apache-2.0

@@ -12,10 +12,10 @@ Every skill in this pack follows these rules. Read them before the first deliver
 
 ## Math
 
-6. **Use the calculator for every financial result.** Ratios, proceeds, gaps, values, net prices, returns and present values come from `scripts/cre_calc.py`. Do not work them out in prose. The router `SKILL.md` gives the command.
+6. **Use the calculator for every financial result.** Ratios, proceeds, gaps, values, net prices, returns and present values come from `scripts/cre_calc.py`. Do not work them out in prose. The skill's `SKILL.md` gives the command.
 7. **Quote the output as returned.** Round for presentation only. If a hand check disagrees with the calculator, find the cause before reporting either number.
 8. **Report the tests that were not run.** `PROVISIONAL` in the sizing output means a threshold or input was missing. Carry that word into the deliverable.
-9. **If the calculator cannot run**, say so and deliver the analysis without computed figures.
+9. **If the calculator cannot run**, say so, give the user the input file and command, and deliver the analysis without computed figures.
 
 ## Thresholds and market data
 

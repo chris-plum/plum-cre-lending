@@ -186,11 +186,11 @@ HIGH | MEDIUM | LOW
 
 ## Related Knowledge Bases
 
-- [Workout and Extension Structures](../../../shared/workout-and-extension-structures.md)
-- [Capital Markets Benchmarks](../../../shared/capital-markets-benchmarks.md)
-- [CMBS Servicing and Default Playbook](../../../shared/cmbs-servicing-and-default-playbook.md)
-- [Working Rules](../../../shared/working-rules.md)
-- [Metric Definitions](../../../shared/metric-definitions.md)
+- [Workout and Extension Structures](../shared/workout-and-extension-structures.md)
+- [Capital Markets Benchmarks](../shared/capital-markets-benchmarks.md)
+- [CMBS Servicing and Default Playbook](../shared/cmbs-servicing-and-default-playbook.md)
+- [Working Rules](../shared/working-rules.md)
+- [Metric Definitions](../shared/metric-definitions.md)
 
 <!--
 SPDX-License-Identifier: Apache-2.0

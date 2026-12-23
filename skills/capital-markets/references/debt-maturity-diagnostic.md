@@ -182,10 +182,10 @@ HIGH | MEDIUM | LOW
 
 ## Related Knowledge Bases
 
-- [Capital Markets Benchmarks](../../../shared/capital-markets-benchmarks.md)
-- [Workout and Extension Structures](../../../shared/workout-and-extension-structures.md)
-- [Metric Definitions](../../../shared/metric-definitions.md)
-- [Working Rules](../../../shared/working-rules.md)
+- [Capital Markets Benchmarks](../shared/capital-markets-benchmarks.md)
+- [Workout and Extension Structures](../shared/workout-and-extension-structures.md)
+- [Metric Definitions](../shared/metric-definitions.md)
+- [Working Rules](../shared/working-rules.md)
 
 <!--
 SPDX-License-Identifier: Apache-2.0

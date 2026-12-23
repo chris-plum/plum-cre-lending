@@ -59,7 +59,7 @@ For each comparable, record the source, sale date, price, size, occupancy, cap r
 For the income approach:
 
 1. Build the buyer's income with the calculator's `noi` command, leaving property tax out of operating expenses.
-2. Find out what a sale does to the tax bill ([Property Tax Reassessment](../../../shared/property-tax-reassessment.md)).
+2. Find out what a sale does to the tax bill ([Property Tax Reassessment](../shared/property-tax-reassessment.md)).
 3. Run `value` across a low, middle and high cap rate, each supported by a comparable or a dated survey. It returns the value on the buyer's taxes and the overstatement if the seller's bill were used.
 4. Where buyers will use debt, run `size` at the middle value to see whether the price can be financed.
 
@@ -154,10 +154,10 @@ HIGH | MEDIUM | LOW
 
 ## Related Knowledge Bases
 
-- [Broker Opinion of Value Guidance](../../../shared/broker-opinion-of-value-guidance.md)
-- [Brokerage Investment Sales Process](../../../shared/brokerage-investment-sales-process.md)
-- [Working Rules](../../../shared/working-rules.md)
-- [Metric Definitions](../../../shared/metric-definitions.md)
+- [Broker Opinion of Value Guidance](../shared/broker-opinion-of-value-guidance.md)
+- [Brokerage Investment Sales Process](../shared/brokerage-investment-sales-process.md)
+- [Working Rules](../shared/working-rules.md)
+- [Metric Definitions](../shared/metric-definitions.md)
 
 <!--
 SPDX-License-Identifier: Apache-2.0

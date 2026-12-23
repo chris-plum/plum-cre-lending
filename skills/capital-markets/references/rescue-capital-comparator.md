@@ -176,11 +176,11 @@ HIGH | MEDIUM | LOW
 
 ## Related Knowledge Bases
 
-- [Rescue Capital and Preferred Equity](../../../shared/rescue-capital-and-pref-equity.md)
-- [Capital Markets Benchmarks](../../../shared/capital-markets-benchmarks.md)
-- [Workout and Extension Structures](../../../shared/workout-and-extension-structures.md)
-- [Working Rules](../../../shared/working-rules.md)
-- [Metric Definitions](../../../shared/metric-definitions.md)
+- [Rescue Capital and Preferred Equity](../shared/rescue-capital-and-pref-equity.md)
+- [Capital Markets Benchmarks](../shared/capital-markets-benchmarks.md)
+- [Workout and Extension Structures](../shared/workout-and-extension-structures.md)
+- [Working Rules](../shared/working-rules.md)
+- [Metric Definitions](../shared/metric-definitions.md)
 
 <!--
 SPDX-License-Identifier: Apache-2.0

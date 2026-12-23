@@ -8,7 +8,7 @@ Draft a U.S. commercial real estate credit approval memorandum that an approval 
 
 Use this skill when screening, sponsor, appraisal, property, and market work is done and the credit has to be written up for an approval authority: a new-money origination, a renewal, an increase, a construction or transitional credit, or a re-underwrite at maturity. Use it as well to challenge a memo someone else drafted before it reaches committee.
 
-This is educational decision support for lender-side credit staff. It is not legal, tax, investment, accounting, appraisal, or financing advice. Your institution's board-approved loan policy, your primary regulator, and your counsel control every conclusion. This is the lender's credit-approval frame. The borrower-side equivalent is [Recap IC Memo Writer](../../capital-markets/references/recap-ic-memo-writer.md); do not mix that frame into this document.
+This is educational decision support for lender-side credit staff. It is not legal, tax, investment, accounting, appraisal, or financing advice. Your institution's board-approved loan policy, your primary regulator, and your counsel control every conclusion. This is the lender's credit-approval frame. The borrower-side equivalent is Recap IC Memo Writer (in the `capital-markets` skill); do not mix that frame into this document.
 
 ---
 
@@ -59,9 +59,9 @@ Build in-place NOI first, then the stabilized case, and show both. Do not presen
 
 - Rent roll: tenant, suite, SF or units, in-place rent, expiration, options, and rent versus market, with signed-not-commenced rent flagged separately
 - Rollover: percentage of rent expiring before maturity and before each extension option, plus the cash cost to re-tenant it at market TI, LC, and downtime
-- Expense review: reconcile trailing to budget and to appraisal and state where they diverge and why, testing taxes for reassessment on sale (see [Property Tax Reassessment](../../../shared/property-tax-reassessment.md)) and insurance for renewal shock
+- Expense review: reconcile trailing to budget and to appraisal and state where they diverge and why, testing taxes for reassessment on sale (see [Property Tax Reassessment](../shared/property-tax-reassessment.md)) and insurance for renewal shock
 - Market: submarket vacancy, absorption, competing construction, and effective rents net of concessions. Challenge the appraisal's market conclusions rather than restating them; restatement is the single most common weakness in a CRE memo.
-- Report DSCR, debt yield, LTV, LTC, and break-even occupancy on both cases and name the binding test. Take these from the calculator's `size` and `metrics` output, and attach the inputs used as an exhibit. Definitions are in [Metric Definitions](../../../shared/metric-definitions.md).
+- Report DSCR, debt yield, LTV, LTC, and break-even occupancy on both cases and name the binding test. Take these from the calculator's `size` and `metrics` output, and attach the inputs used as an exhibit. Definitions are in [Metric Definitions](../shared/metric-definitions.md).
 
 ### Step 4: Work the Repayment Waterfall in Order
 
@@ -204,11 +204,11 @@ HIGH | MEDIUM | LOW
 
 ## Related Knowledge Bases
 
-- [Credit Memo and Appraisal Review Standards](../../../shared/credit-memo-and-appraisal-review-standards.md)
-- [Lender Credit Policy Benchmarks](../../../shared/lender-credit-policy-benchmarks.md)
-- [Regulatory Risk Rating and Classification](../../../shared/regulatory-risk-rating-and-classification.md)
-- [Working Rules](../../../shared/working-rules.md)
-- [Metric Definitions](../../../shared/metric-definitions.md)
+- [Credit Memo and Appraisal Review Standards](../shared/credit-memo-and-appraisal-review-standards.md)
+- [Lender Credit Policy Benchmarks](../shared/lender-credit-policy-benchmarks.md)
+- [Regulatory Risk Rating and Classification](../shared/regulatory-risk-rating-and-classification.md)
+- [Working Rules](../shared/working-rules.md)
+- [Metric Definitions](../shared/metric-definitions.md)
 
 <!--
 SPDX-License-Identifier: Apache-2.0

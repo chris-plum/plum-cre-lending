@@ -137,10 +137,10 @@ HIGH | MEDIUM | LOW
 
 ## Related Knowledge Bases
 
-- [Offer Negotiation and Closing Playbook](../../../shared/offer-negotiation-and-closing-playbook.md)
-- [Brokerage Investment Sales Process](../../../shared/brokerage-investment-sales-process.md)
-- [Working Rules](../../../shared/working-rules.md)
-- [Metric Definitions](../../../shared/metric-definitions.md)
+- [Offer Negotiation and Closing Playbook](../shared/offer-negotiation-and-closing-playbook.md)
+- [Brokerage Investment Sales Process](../shared/brokerage-investment-sales-process.md)
+- [Working Rules](../shared/working-rules.md)
+- [Metric Definitions](../shared/metric-definitions.md)
 
 <!--
 SPDX-License-Identifier: Apache-2.0

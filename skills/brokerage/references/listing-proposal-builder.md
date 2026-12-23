@@ -135,10 +135,10 @@ HIGH | MEDIUM | LOW
 
 ## Related Knowledge Bases
 
-- [Brokerage Investment Sales Process](../../../shared/brokerage-investment-sales-process.md)
-- [Broker Opinion of Value Guidance](../../../shared/broker-opinion-of-value-guidance.md)
-- [Working Rules](../../../shared/working-rules.md)
-- [Metric Definitions](../../../shared/metric-definitions.md)
+- [Brokerage Investment Sales Process](../shared/brokerage-investment-sales-process.md)
+- [Broker Opinion of Value Guidance](../shared/broker-opinion-of-value-guidance.md)
+- [Working Rules](../shared/working-rules.md)
+- [Metric Definitions](../shared/metric-definitions.md)
 
 <!--
 SPDX-License-Identifier: Apache-2.0

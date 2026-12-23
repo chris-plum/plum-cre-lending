@@ -1,6 +1,6 @@
 # Source Status
 
-Checked 2026-12-23. Rules and figures in this plugin were checked against the sources linked beside them, except the items below. Confirm these before relying on them.
+Checked 2026-12-23. Rules and figures in this pack were checked against the sources linked beside them, except the items below. Confirm these before relying on them.
 
 | Item | Where it is used | Status |
 |---|---|---|

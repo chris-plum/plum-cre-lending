@@ -1,0 +1,18 @@
+plum-cre-lending
+Copyright 2026 Plum
+
+Licensed under the Apache License, Version 2.0.
+
+Third-party notices
+-------------------
+Portions of the files under skills/ and shared/ are derived from the work below
+and have been modified by Plum. Each of those files carries its own notice.
+
+CRE Agent Skills
+Copyright 2026 Avi Hacker, J.D. / The AI Consulting Network
+
+This product includes skill files and domain knowledge originally developed
+as part of the CRE Acquisition Orchestrator project:
+https://github.com/ahacker-1/cre-acquisition-orchestrator
+
+Licensed under the Apache License, Version 2.0.

@@ -187,10 +187,10 @@ HIGH | MEDIUM | LOW
 
 ## Related Knowledge Bases
 
-- [Capital Markets Benchmarks](../../../shared/capital-markets-benchmarks.md)
-- [Rescue Capital and Preferred Equity](../../../shared/rescue-capital-and-pref-equity.md)
-- [Metric Definitions](../../../shared/metric-definitions.md)
-- [Working Rules](../../../shared/working-rules.md)
+- [Capital Markets Benchmarks](../shared/capital-markets-benchmarks.md)
+- [Rescue Capital and Preferred Equity](../shared/rescue-capital-and-pref-equity.md)
+- [Metric Definitions](../shared/metric-definitions.md)
+- [Working Rules](../shared/working-rules.md)
 
 <!--
 SPDX-License-Identifier: Apache-2.0

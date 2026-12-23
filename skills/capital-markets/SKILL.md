@@ -1,19 +1,17 @@
 ---
 name: capital-markets
 description: "Works through U.S. commercial real estate debt maturities, refinancing and recapitalization from the borrower's side. Use when a loan is maturing, when finding a refinance gap, planning an extension or workout, comparing rescue capital, preferred equity, mezzanine or term sheets, preparing for CMBS special servicing, or writing a lender update or recapitalization memo."
-argument-hint: "[task or documents]"
 license: Apache-2.0
+compatibility: Works with any agent that supports Agent Skills. The calculator needs Python 3.9+ and permission to run a local command.
 ---
 
 # CRE Capital Markets
 
-Eight skills for owners, sponsors and their advisers. For a lender's own credit decision, use the `lender-credit` skill in this plugin.
-
-Request: $ARGUMENTS
+Eight skills for owners, sponsors and their advisers. For a lender's own credit decision, use the `lender-credit` skill if it is installed.
 
 ## How to Work
 
-1. Read [Working Rules](../../shared/working-rules.md) once per session. They cover sources, thresholds, and treating documents as data.
+1. Read [Working Rules](shared/working-rules.md) once per session. They cover sources, thresholds, and treating documents as data.
 2. Pick the skill from the table and read its file in full. If two fit, say which one you chose and why. If the request is unclear, ask one question.
 3. Read the shared files that skill points to.
 4. Follow its steps. Skip a step only when its inputs are missing, and say so.
@@ -35,12 +33,18 @@ Request: $ARGUMENTS
 
 ## Calculator
 
+`scripts/cre_calc.py` is in the same folder as this file. It needs Python 3.9 or later and no packages. Run it by its full path, using the folder this file was loaded from:
+
 ```bash
-python3 "${CLAUDE_PLUGIN_ROOT}/scripts/cre_calc.py" example COMMAND    # print a sample input
-python3 "${CLAUDE_PLUGIN_ROOT}/scripts/cre_calc.py" COMMAND input.json # run it
+python3 /path/to/capital-markets/scripts/cre_calc.py example COMMAND     # print a sample input
+python3 /path/to/capital-markets/scripts/cre_calc.py COMMAND input.json  # run it
 ```
 
-If `${CLAUDE_PLUGIN_ROOT}` is not filled in, the script is at `../../scripts/cre_calc.py` relative to this file. Print the example first to get the field names. Its figures are made up, so replace every value and delete any field the user has no figure for. Rates and ratios are decimals, so 5.75% is `0.0575`. The calculator rejects unknown fields and never fills in a lender threshold.
+On Windows, use `python` or `py -3` if `python3` is not found. Save input files in the user's working folder, not in this one.
+
+Print the example first to get the field names. Its figures are made up, so replace every value and delete any field the user has no figure for. Rates and ratios are decimals, so 5.75% is `0.0575`. The calculator rejects unknown fields and never fills in a lender threshold.
+
+If you cannot run commands here, say so and give the user the input file and the command to run. Do not work the results out yourself.
 
 | Command | Result |
 |---|---|
@@ -54,14 +58,16 @@ If `${CLAUDE_PLUGIN_ROOT}` is not filled in, the script is at `../../scripts/cre
 
 ## Shared Files
 
-- [Metric Definitions](../../shared/metric-definitions.md) - how every ratio, gap and value is defined
-- [Capital Markets Benchmarks](../../shared/capital-markets-benchmarks.md) - sizing order, refinance gap, capital stack options
-- [Lender Criteria](../../shared/lender-criteria.md) - published program limits and CMBS watchlist codes
-- [Workout and Extension Structures](../../shared/workout-and-extension-structures.md) - extensions, modifications, forbearance, discounted payoffs
-- [Rescue Capital and Preferred Equity](../../shared/rescue-capital-and-pref-equity.md) - preferred equity, mezzanine, joint venture equity
-- [CMBS Servicing and Default Playbook](../../shared/cmbs-servicing-and-default-playbook.md) - servicing roles, transfers, borrower package
-- [Property Tax Reassessment](../../shared/property-tax-reassessment.md) - what a sale or entity transfer does to the tax bill
-- [Market Data](../../shared/market-data.md) - dated market snapshot
+Read only the ones the task needs.
+
+- [Metric Definitions](shared/metric-definitions.md) - how every ratio, gap and value is defined
+- [Capital Markets Benchmarks](shared/capital-markets-benchmarks.md) - sizing order, refinance gap, capital stack options
+- [Lender Criteria](shared/lender-criteria.md) - published program limits and CMBS watchlist codes
+- [Workout and Extension Structures](shared/workout-and-extension-structures.md) - extensions, modifications, forbearance, discounted payoffs
+- [Rescue Capital and Preferred Equity](shared/rescue-capital-and-pref-equity.md) - preferred equity, mezzanine, joint venture equity
+- [CMBS Servicing and Default Playbook](shared/cmbs-servicing-and-default-playbook.md) - servicing roles, transfers, borrower package
+- [Property Tax Reassessment](shared/property-tax-reassessment.md) - what a sale or entity transfer does to the tax bill
+- [Market Data](shared/market-data.md) - dated market snapshot
 
 <!--
 SPDX-License-Identifier: Apache-2.0

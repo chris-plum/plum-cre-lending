@@ -82,7 +82,7 @@ Flag missing items that materially weaken:
 Check three items that often surface late:
 
 - **Debt:** payoff amount, prepayment cost, assumption rights, and lender notice periods. A prepayment premium can change the seller's net price or timing.
-- **Property tax:** the current assessment and what a sale does to it ([Property Tax Reassessment](../../../shared/property-tax-reassessment.md)).
+- **Property tax:** the current assessment and what a sale does to it ([Property Tax Reassessment](../shared/property-tax-reassessment.md)).
 - **Consents:** partner, ground lessor, tenant purchase rights, or franchisor approvals.
 
 ### Step 5: Recommend the Next Steps
@@ -168,9 +168,9 @@ HIGH | MEDIUM | LOW
 
 ## Related Knowledge Bases
 
-- [Brokerage Investment Sales Process](../../../shared/brokerage-investment-sales-process.md)
-- [Working Rules](../../../shared/working-rules.md)
-- [Metric Definitions](../../../shared/metric-definitions.md)
+- [Brokerage Investment Sales Process](../shared/brokerage-investment-sales-process.md)
+- [Working Rules](../shared/working-rules.md)
+- [Metric Definitions](../shared/metric-definitions.md)
 
 <!--
 SPDX-License-Identifier: Apache-2.0

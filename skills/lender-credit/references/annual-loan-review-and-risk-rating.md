@@ -51,12 +51,12 @@ The review is only as good as the file, so inventory what was required, what arr
 
 ### Step 3: Rebuild Property Performance
 
-Rebuild the numbers rather than rolling forward last year's model. Run the calculator's `noi`, `metrics`, `stress` and `size` commands on the refreshed inputs. Formula definitions are in [Metric Definitions](../../../shared/metric-definitions.md); do not restate them in the output.
+Rebuild the numbers rather than rolling forward last year's model. Run the calculator's `noi`, `metrics`, `stress` and `size` commands on the refreshed inputs. Formula definitions are in [Metric Definitions](../shared/metric-definitions.md); do not restate them in the output.
 
 - **NOI**: trailing 12 and annualized trailing 3, with the underwriting conventions applied consistently to both periods (management fee, replacement reserves, and leasing costs per the institution's convention). Show the bridge from prior-review NOI to current NOI by line item: occupancy, rate, expense, tax reassessment, insurance reset.
 - **DSCR and debt yield**: DSCR on the actual payment and again as if amortizing where the loan is interest-only or partially interest-only, stating which NOI and which debt service each figure used; debt yield on in-place NOI, which, being independent of rate, amortization, and cap rate, is the cleanest year-over-year comparison when rates have moved.
 - **Occupancy, rollover, and concentration**: economic versus physical occupancy, signed-not-commenced rent shown separately, percent of base rent expiring before maturity and before each extension option, top tenant and top five exposure, any termination, contraction, or co-tenancy right arriving before maturity, and the capital cost of re-tenanting that rollover.
-- **Cushion and exit**: how far occupancy or rate can fall before coverage reaches 1.00x, and the projected maturity balance against a stressed value and coverage test. Origination-market averages check the exit for reasonableness and are not rating thresholds; dated figures are in [Market Data](../../../shared/market-data.md) and need a check for a newer release.
+- **Cushion and exit**: how far occupancy or rate can fall before coverage reaches 1.00x, and the projected maturity balance against a stressed value and coverage test. Origination-market averages check the exit for reasonableness and are not rating thresholds; dated figures are in [Market Data](../shared/market-data.md) and need a check for a newer release.
 
 ### Step 4: Test Collateral Value and Appraisal Age
 
@@ -81,7 +81,7 @@ Rebuild the numbers rather than rolling forward last year's model. Run the calcu
 
 ### Step 7: Assign the Classification and Grade, Document Migration, Set Actions
 
-Rate the risk over the remaining term, not the payment record, assessing expected performance over at least the next twelve months. Use the definitions in [Regulatory Risk Rating and Classification](../../../shared/regulatory-risk-rating-and-classification.md).
+Rate the risk over the remaining term, not the payment record, assessing expected performance over at least the next twelve months. Use the definitions in [Regulatory Risk Rating and Classification](../shared/regulatory-risk-rating-and-classification.md).
 
 | Conclusion | Supports |
 |---|---|
@@ -201,10 +201,10 @@ HIGH | MEDIUM | LOW
 
 ## Related Knowledge Bases
 
-- [Regulatory Risk Rating and Classification](../../../shared/regulatory-risk-rating-and-classification.md)
-- [Lender Credit Policy Benchmarks](../../../shared/lender-credit-policy-benchmarks.md)
-- [Metric Definitions](../../../shared/metric-definitions.md)
-- [Working Rules](../../../shared/working-rules.md)
+- [Regulatory Risk Rating and Classification](../shared/regulatory-risk-rating-and-classification.md)
+- [Lender Credit Policy Benchmarks](../shared/lender-credit-policy-benchmarks.md)
+- [Metric Definitions](../shared/metric-definitions.md)
+- [Working Rules](../shared/working-rules.md)
 
 <!--
 SPDX-License-Identifier: Apache-2.0

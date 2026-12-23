@@ -147,10 +147,10 @@ HIGH | MEDIUM | LOW
 
 ## Related Knowledge Bases
 
-- [Marketing Confidentiality and Buyer Process](../../../shared/marketing-confidentiality-and-buyer-process.md)
-- [Brokerage Investment Sales Process](../../../shared/brokerage-investment-sales-process.md)
-- [Working Rules](../../../shared/working-rules.md)
-- [Metric Definitions](../../../shared/metric-definitions.md)
+- [Marketing Confidentiality and Buyer Process](../shared/marketing-confidentiality-and-buyer-process.md)
+- [Brokerage Investment Sales Process](../shared/brokerage-investment-sales-process.md)
+- [Working Rules](../shared/working-rules.md)
+- [Metric Definitions](../shared/metric-definitions.md)
 
 <!--
 SPDX-License-Identifier: Apache-2.0

@@ -46,7 +46,7 @@ Read the documents before touching the numbers. List, with a document and sectio
 
 Run each test on the document definition, then run the same test on the underwriting definition, and report both when they diverge. The OCC handbook states directly that debt service coverage calculations for covenant compliance may differ from the DSCR used for underwriting and risk-rating analysis. A pass on the document definition paired with a fail on the underwriting definition is the most common quiet deterioration in a CRE book, and it belongs on the report.
 
-For each test show: covenant level, delivered result on each definition, the prior two test periods, and pass, fail, or not testable. Run the calculator's `metrics` command once per definition, then `stress` with the covenant levels as `floors` to get the income, rate and value at which each covenant breaks. Formula definitions are in [Metric Definitions](../../../shared/metric-definitions.md).
+For each test show: covenant level, delivered result on each definition, the prior two test periods, and pass, fail, or not testable. Run the calculator's `metrics` command once per definition, then `stress` with the covenant levels as `floors` to get the income, rate and value at which each covenant breaks. Formula definitions are in [Metric Definitions](../shared/metric-definitions.md).
 
 Calibration points, each labeled by source rather than treated as a policy level:
 
@@ -95,7 +95,7 @@ Work the published indicator set rather than inventing one. From the OCC handboo
 
 ### Step 7: Reach the Watchlist Verdict and Write the Action Plan
 
-Watchlist is a management designation, not a regulatory grade. In common practice it sits inside the pass grades for credits that are acceptable but warrant more than the normal level of monitoring. It is not an adverse classification, and the escalation ladder runs watchlist, then special mention, then substandard, as set out in [Regulatory Risk Rating and Classification](../../../shared/regulatory-risk-rating-and-classification.md).
+Watchlist is a management designation, not a regulatory grade. In common practice it sits inside the pass grades for credits that are acceptable but warrant more than the normal level of monitoring. It is not an adverse classification, and the escalation ladder runs watchlist, then special mention, then substandard, as set out in [Regulatory Risk Rating and Classification](../shared/regulatory-risk-rating-and-classification.md).
 
 | Recommendation | When it applies |
 |---|---|
@@ -105,7 +105,7 @@ Watchlist is a management designation, not a regulatory grade. In common practic
 | ELEVATE | Well-defined weaknesses now jeopardize repayment; refer for a special mention or substandard determination |
 | REMOVE | The listed condition is cured against a stated release threshold and has held for the required period |
 
-Every recommendation carries a written release threshold, an owner, and a next test date. Never remove a loan on a single improved period. Where the condition has moved past monitoring into restructure, refer to [Problem Loan and Modification Analyst](problem-loan-and-modification-analyst.md); roll the listings and migration into [CRE Portfolio Concentration and Stress Tester](cre-portfolio-concentration-and-stress-tester.md); for the borrower-side package see [Lender Update Package Builder](../../capital-markets/references/lender-update-package-builder.md).
+Every recommendation carries a written release threshold, an owner, and a next test date. Never remove a loan on a single improved period. Where the condition has moved past monitoring into restructure, refer to [Problem Loan and Modification Analyst](problem-loan-and-modification-analyst.md); roll the listings and migration into [CRE Portfolio Concentration and Stress Tester](cre-portfolio-concentration-and-stress-tester.md); for the borrower-side package see Lender Update Package Builder (in the `capital-markets` skill).
 
 ---
 
@@ -203,10 +203,10 @@ HIGH | MEDIUM | LOW
 
 ## Related Knowledge Bases
 
-- [Regulatory Risk Rating and Classification](../../../shared/regulatory-risk-rating-and-classification.md)
-- [Lender Credit Policy Benchmarks](../../../shared/lender-credit-policy-benchmarks.md)
-- [Metric Definitions](../../../shared/metric-definitions.md)
-- [Working Rules](../../../shared/working-rules.md)
+- [Regulatory Risk Rating and Classification](../shared/regulatory-risk-rating-and-classification.md)
+- [Lender Credit Policy Benchmarks](../shared/lender-credit-policy-benchmarks.md)
+- [Metric Definitions](../shared/metric-definitions.md)
+- [Working Rules](../shared/working-rules.md)
 
 <!--
 SPDX-License-Identifier: Apache-2.0

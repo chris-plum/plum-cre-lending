@@ -39,7 +39,7 @@ Classify:
 - specially serviced
 - monetary or non-monetary default
 
-For a watchlisted loan, find the CREFC code and compare it with the trigger in [Lender Criteria](../../../shared/lender-criteria.md). Report what would clear it. Keep three things apart: watchlist status, default under the loan documents, and transfer under the PSA.
+For a watchlisted loan, find the CREFC code and compare it with the trigger in [Lender Criteria](../shared/lender-criteria.md). Report what would clear it. Keep three things apart: watchlist status, default under the loan documents, and transfer under the PSA.
 
 ### Step 2: Identify Decision Authority
 
@@ -170,11 +170,11 @@ HIGH | MEDIUM | LOW
 
 ## Related Knowledge Bases
 
-- [CMBS Servicing and Default Playbook](../../../shared/cmbs-servicing-and-default-playbook.md)
-- [Workout and Extension Structures](../../../shared/workout-and-extension-structures.md)
-- [Capital Markets Benchmarks](../../../shared/capital-markets-benchmarks.md)
-- [Working Rules](../../../shared/working-rules.md)
-- [Metric Definitions](../../../shared/metric-definitions.md)
+- [CMBS Servicing and Default Playbook](../shared/cmbs-servicing-and-default-playbook.md)
+- [Workout and Extension Structures](../shared/workout-and-extension-structures.md)
+- [Capital Markets Benchmarks](../shared/capital-markets-benchmarks.md)
+- [Working Rules](../shared/working-rules.md)
+- [Metric Definitions](../shared/metric-definitions.md)
 
 <!--
 SPDX-License-Identifier: Apache-2.0
