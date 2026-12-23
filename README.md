@@ -17,24 +17,49 @@ With Node.js installed, run this in your project folder:
 npx skills add chris-plum/plum-cre-lending
 ```
 
-It asks which agents to install for. Add `-g` to install for every project.
+It asks which agents to install for. Add `-g` to install for every project. The installer supports [more than 70 agents](https://github.com/vercel-labs/skills/blob/main/docs/agents.md).
 
 ### By hand
 
 Download this repo and copy the folders inside `skills/` to where your agent looks. Each folder is complete on its own, so you can take one or all three.
 
+Most agents share one location: `.agents/skills/` in your project, or `~/.agents/skills/` for all projects. These read both:
+
+- **Editors and extensions:** Cursor, Windsurf, Zed, Roo Code, Kilo Code, JetBrains Junie
+- **Terminal agents:** Codex, Gemini CLI, Goose, Kimi Code, OpenCode, Amp, Factory Droid, Warp, Augment, Qwen Code, Mistral Vibe
+- **Other agents:** OpenClaw, OpenHands
+
+These use a different location for at least one of the two:
+
 | Agent | Project folder | All projects |
 |---|---|---|
-| Cursor, Codex, Goose | `.agents/skills/` | `~/.agents/skills/` |
-| Kimi Code | `.agents/skills/` or `.kimi-code/skills/` | `~/.agents/skills/` or `~/.kimi-code/skills/` |
+| Claude Code | `.claude/skills/` | `~/.claude/skills/` |
+| Grok Build | `.grok/skills/` | `~/.grok/skills/` or `~/.agents/skills/` |
+| GitHub Copilot, including VS Code | `.github/skills/` | `~/.copilot/skills/` |
 | Antigravity | `.agents/skills/` | `~/.gemini/config/skills/` |
 | Cline | `.cline/skills/` | `~/.cline/skills/` |
-| Claude Code | `.claude/skills/` | `~/.claude/skills/` |
-| Anything else that reads `SKILL.md` | Check its docs. `.agents/skills/` is the usual place | |
+| Kiro | `.kiro/skills/` | `~/.kiro/skills/` |
+| Trae | `.trae/skills/` | `~/.trae/skills/` |
+| Continue | `.continue/skills/` | `~/.continue/skills/` |
+| Hermes Agent | `.agents/skills/` | `~/.hermes/skills/` |
+| Devin, Replit | `.agents/skills/` | Set in the web app |
 
-For Cline, copy by hand. Its docs do not list the `.agents/skills/` folder that the installer uses.
+If your agent isn't listed, check its docs for `SKILL.md` support and try `.agents/skills/` first.
 
-These paths were checked in December 2026 and can change between versions.
+- **Cline and Grok Build:** copy by hand for a single project. The installer uses `.agents/skills/`, which their docs don't list as a project folder.
+- **Trusted projects:** some agents, such as Zed, Junie and Mistral Vibe, load project skills only after you trust the project.
+
+These paths were checked in December 2026 and can change between versions. Most come from each agent's own docs. Those for Trae and Continue, and the Hermes Agent project folder, come from the installer's list.
+
+### Chat apps
+
+Zip one skill folder, such as `skills/lender-credit`, and upload it.
+
+- **Claude:** turn on code execution in settings, then follow [Anthropic's steps](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+- **ChatGPT:** listed for Business, Enterprise, Healthcare and Edu plans. Follow [OpenAI's steps](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
+- **Grok:** the app [supports skills](https://x.ai/news/grok-skills), but we haven't confirmed that it reads the extra files in a zip. Grok Build is the safer choice.
+
+The calculator runs only if the app can execute Python. If it can't, the skill gives you the input file and command to run yourself.
 
 ### Agents without skill support
 
